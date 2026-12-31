@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.4.1
+
+- After an update Tripwire carries on where it was, instead of checking you again.
+- Opening a new version from its disk image no longer crashes when the old one isn't allowed to quit.
+
+## 1.4.0
+
+- **Updates itself:** looks for a new version every day at 12 AM and shows a banner that stays. One click on Update installs it and opens Tripwire again, in the same place in the Dock.
+- **New icon:** a tripwire that opens into an eye, with dark and tinted versions.
+- **When Tripwire detects you left**, choose what happens: nothing, the screen saver, display sleep or MacGuard.
+- **MacGuard:** covers the Mac and holds its keyboard and trackpad while AI agents keep working.
+- **Fully automatic:** no I'm Leaving button. Moving or turning the Mac, the lid, the charger, a device, or a hand after a break sets off a check. The first time nobody is recognised it says "Back off", the second time it locks or sounds the alarm.
+- **Far less camera and energy:** short looks, fewer of them, and never filming an empty room.
+- Video of intruders instead of only photos.
+- Quiet places as well as quiet hours.
+- Tripwire's window no longer drops behind others after Touch ID.
+
 ## 1.1.1
 
 - The microphone is always released after an intruder clip. When the countdown recognised you, the recording could fail to start and leave the microphone open, showing the orange indicator with nobody there.
