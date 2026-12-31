@@ -1,10 +1,13 @@
 # Changelog
 
+## 1.6.1
+
+- **Updating reopens Tripwire.** The old and the new version waited for each other, and both ended up closed.
+
 ## 1.6.0
 
 - **Reads the light:** somebody getting up and somebody else sitting down changes the light on the screen for several seconds. After a pause, that makes a look more likely and steady light makes one less likely. It learns how much the light changes around you anyway. It uses the Mac's own light sensor, not the camera.
 - **Notices a hand coming to rest:** a palm or arm laid on the Mac or its desk after 5 seconds without one gets a short look, before anything is used. A stranger is told to back off; if nobody is there it stays silent, checks the next touch, and counts towards you having left. You resting your own hands again is looked at less and less often.
-- **Updating always reopens Tripwire.** After the last update the new version could quit right after opening. Updating needs no Touch ID; quitting it yourself still does.
 
 ## 1.4.1
 
